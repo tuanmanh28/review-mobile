@@ -28,3 +28,4 @@ How to run, how to work through a lesson, and how to add a new lesson are covere
 | Lesson | Topic | Android | iOS |
 |---|---|---|---|
 | 01 | Language basics: null-safety/optional, extension, data class/struct, sealed/enum, interface/protocol, generics | ✅ | ✅ |
+| 02 | Memory management: GC & references, Context leaks, LeakCanary ↔ ARC, weak/unowned, retain cycles, capture lists, autorelease pool, leak finding | ✅ | ✅ |
